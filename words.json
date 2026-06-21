@@ -1,0 +1,72 @@
+[
+  {
+    "category": "Beverages",
+    "innocentWord": "Coffee",
+    "impostorWord": "Tea"
+  },
+  {
+    "category": "Fast Food",
+    "innocentWord": "Hamburger",
+    "impostorWord": "Sandwich"
+  },
+  {
+    "category": "Footwear",
+    "innocentWord": "Sneakers",
+    "impostorWord": "Running Shoes"
+  },
+  {
+    "category": "Bedding Items",
+    "innocentWord": "Pillow",
+    "impostorWord": "Cushion"
+  },
+  {
+    "category": "Racket Sports",
+    "innocentWord": "Tennis",
+    "impostorWord": "Badminton"
+  },
+  {
+    "category": "Hand Jewelry",
+    "innocentWord": "Ring",
+    "impostorWord": "Bracelet"
+  },
+  {
+    "category": "Personal Computers",
+    "innocentWord": "Laptop",
+    "impostorWord": "Tablet"
+  },
+  {
+    "category": "Domestic Pets",
+    "innocentWord": "Cat",
+    "impostorWord": "Dog"
+  },
+  {
+    "category": "Public Structures",
+    "innocentWord": "Library",
+    "impostorWord": "Museum"
+  },
+  {
+    "category": "Citrus Fruits",
+    "innocentWord": "Orange",
+    "impostorWord": "Lemon"
+  },
+  {
+    "category": "Kitchen Cutlery",
+    "innocentWord": "Knife",
+    "impostorWord": "Scissors"
+  },
+  {
+    "category": "Winter Attire",
+    "innocentWord": "Sweater",
+    "impostorWord": "Jacket"
+  },
+  {
+    "category": "Writing Tools",
+    "innocentWord": "Pen",
+    "impostorWord": "Pencil"
+  },
+  {
+    "category": "Tabletop Games",
+    "innocentWord": "Chess",
+    "impostorWord": "Checkers"
+  }
+]
